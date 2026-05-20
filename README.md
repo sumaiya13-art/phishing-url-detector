@@ -14,6 +14,10 @@ A cybersecurity-based phishing URL detection web application built using Python 
 - HTML
 - CSS
 
+## Screenshot
+
+![Project Screenshot](screenshot.png)
+
 ## How to Run
 
 pip install flask
