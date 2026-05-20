@@ -1,0 +1,120 @@
+body{
+    margin:0;
+    padding:0;
+
+    font-family:Arial, sans-serif;
+    color:white;
+
+    background-color:#0a0f1c;
+
+    /* Cyber Grid Pattern */
+    background-image:
+    linear-gradient(rgba(0,255,150,0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0,255,150,0.08) 1px, transparent 1px);
+
+    background-size:40px 40px;
+}
+
+/* Main Box */
+.box{
+    width:500px;
+
+    margin:80px auto;
+    padding:40px;
+
+    background:rgba(17,24,39,0.95);
+
+    border-radius:20px;
+
+    box-shadow:
+    0 0 25px rgba(0,255,150,0.3);
+
+    backdrop-filter:blur(10px);
+
+    text-align:center;
+}
+
+/* Title */
+h1{
+    color:#00ff99;
+
+    font-size:32px;
+
+    margin-bottom:30px;
+
+    text-shadow:
+    0 0 10px rgba(0,255,150,0.8);
+}
+
+/* Input Box */
+input{
+    width:90%;
+
+    padding:15px;
+
+    border:none;
+    border-radius:10px;
+
+    background:#1f2937;
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+
+    box-shadow:
+    inset 0 0 10px rgba(0,255,150,0.2);
+}
+
+/* Button */
+button{
+    margin-top:20px;
+
+    padding:12px 25px;
+
+    background:#00ff99;
+    color:black;
+
+    border:none;
+    border-radius:10px;
+
+    font-size:16px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+/* Hover */
+button:hover{
+    background:#00cc77;
+
+    transform:scale(1.05);
+
+    box-shadow:
+    0 0 15px rgba(0,255,150,0.7);
+}
+
+/* Result */
+h2{
+    margin-top:25px;
+
+    color:#ff4d4d;
+
+    text-shadow:
+    0 0 8px rgba(255,0,0,0.7);
+}
+
+/* List */
+ul{
+    text-align:left;
+
+    margin-top:20px;
+}
+
+li{
+    margin:10px 0;
+
+    color:#d1d5db;
+}
